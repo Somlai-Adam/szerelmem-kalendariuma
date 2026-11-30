@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventi Kalendárium 🎄</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <div class="snow"></div>
+            <h1>Szerelmem Adventi Kalendáriuma</h1>
+            <p>Nyisd ki gyorsam manókám a mait! ❤️</p>
+            <div id="date"></div>
+        </header>
+
+        <section class="calendar" id="calendar">
+            <!-- A 24 ablakot JavaScript generálja -->
+        </section>
+
+       
+
+    </main>
+
+    <!-- Meglepetés ablak -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button class="close" id="closeModal">✕</button>
+            <div class="gift">🎁</div>
+            <h2 id="modalTitle"></h2>
+            <p id="modalText"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
